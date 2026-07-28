@@ -1,0 +1,9 @@
+target/
+project/target/
+.bsp/
+.scala-build/
+cs
+test2.scala
+*.log
+.metals/
+.bloop/
